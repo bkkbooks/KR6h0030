@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR6h0030/T/v1
+canonical_location: https://kanripo.org/bkk/KR6h0030/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 奮迅王問經
+  identifiers:
+    krp: KR6h0030
+    cbeta: T13n0421
+    cbeta_old_id: T13n0421
+    authorityid: CA0001023
+    json_key: T0421
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T13/T13n0421.xml
+    old_id: T13n0421
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6h0030_000-T.yaml, hash: 'sha256:996cb30691bcc4fb4a19736b97dca59eb486b7ea38cb719cb737405f43ec05bc'}
+  - {seq: 1, filename: KR6h0030_001-T.yaml, hash: 'sha256:7771c1d88a7a7589341313a9ba60cac1a0c01dca9e013e262bc39e0ba816be0e'}
+  - {seq: 2, filename: KR6h0030_002-T.yaml, hash: 'sha256:84755984fa94eda6b130a62ab8767763b6c6192e01ee18129a1263bfdeca3f47'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6h0030_000-T.markers.yaml, hash: 'sha256:b860f443162664482444c2001d387c988ee5c493c110137ac462f77eb6eb5e0f'}
+  - {seq: 1, role: markers, filename: assets/KR6h0030_001-T.markers.yaml, hash: 'sha256:668a4c6e7e02083084e3e1cfe855a6c985bdf9d46acb2bfaf9327383f801baeb'}
+  - {seq: 2, role: markers, filename: assets/KR6h0030_002-T.markers.yaml, hash: 'sha256:2400d5cd244bcadfcb581076f8e71d0a5c57c22c2359ac490309e1cc6bfb7338'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6h0030_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 翻譯之記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6h0030_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9288
+  label: 奮迅王問經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6h0030_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8978
+  label: 奮迅王問經卷下
+  type: juan
+  level: 1
+hash: sha256:762d95ea4d3b6c5b94504473f60c311bb0d346a5c325fd87273f0372409a2a0c
