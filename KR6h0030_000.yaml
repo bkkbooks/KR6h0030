@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6h0030/t/v1/juan/0
 seq: 0
-front:
+body:
   text: 奮迅王問經翻譯之記一切菩薩功行普修依德立名字號平等隨所顯發稱謂不同説法問論多依自字故奮迅王問奮迅法如來為説四種奮迅其有人能具此奮迅則於一切皆能奮迅魏尚書令儀同高公今欲以此四種奮迅於一切處普奮迅故置能譯人在宅上面出此四種奮迅法門沙門曇林瞿曇流支興和四年歲次壬戌月建在申朔次乙丑甲午之日啓夾創筆凡有一萬八千三百四十一字
   hash: sha256:54a98c0363530abaf81f52dbe1476bc5d50adde05c7bc1f1b1edc1fba0c3c96a
   markers:
   - {type: 序, offset: 0, content: 翻譯之記, id: KR6h0030_T_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 奮迅王問經
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T13/T13n0421.xml
     old_id: T13n0421
-hash: sha256:e38e90a50918c5155d239874fb0d66f9a7488155bc5e4b38b80d0e80d4a80095
+hash: sha256:3a0d4581d808c320fa9ea754a658567684481238dd01567ed76877c6b5dbc867

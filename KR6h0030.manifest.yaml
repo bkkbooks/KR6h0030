@@ -36,11 +36,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6h0030_000.yaml, hash: 'sha256:e38e90a50918c5155d239874fb0d66f9a7488155bc5e4b38b80d0e80d4a80095'}
+  - {seq: 0, filename: KR6h0030_000.yaml, hash: 'sha256:3a0d4581d808c320fa9ea754a658567684481238dd01567ed76877c6b5dbc867'}
   - {seq: 1, filename: KR6h0030_001.yaml, hash: 'sha256:a24143334497c258206ca7987c4c621d3fcdc41c948d190a53393e3c49bb65a2'}
   - {seq: 2, filename: KR6h0030_002.yaml, hash: 'sha256:afbd523679878ac05e1b9e50134797bcc6bd49a4127b645031a34013a5aa6a68'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6h0030_000.markers.yaml, hash: 'sha256:b32fa91810ba8bd2a5502a44af94871bc3957e3e89c8b24af7feb2d9f09db160'}
+  - {seq: 0, role: markers, filename: assets/KR6h0030_000.markers.yaml, hash: 'sha256:f86b866408bfd362987008461412a391375497d0e002270954f401868afb84b3'}
   - {seq: 1, role: markers, filename: assets/KR6h0030_001.markers.yaml, hash: 'sha256:863242b582a5f0051ad2395cc3181c984602053de3d4964cac778fa43016a353'}
   - {seq: 2, role: markers, filename: assets/KR6h0030_002.markers.yaml, hash: 'sha256:f7db21c94d574f240c4f84405a3e98082190e058c52e70fccf0fff1783dd416d'}
 table_of_contents:
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6h0030_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 翻譯之記
@@ -74,7 +74,7 @@ table_of_contents:
   label: 奮迅王問經卷下
   type: juan
   level: 1
-hash: sha256:10a4fa8add0f3bebda635706c516e9aac8d477e32ecae2118a3563f98c14b123
+hash: sha256:80ea5a01171866217aab3d4be9b34e50f2747845f15fef220e8953325544c10f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
